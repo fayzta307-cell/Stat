@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة إحصاء بعيوننا | رؤية جديدة للبيانات</title>
+    <!-- تضمين مكتبة Tailwind CSS للتصميم الحديث -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- تضمين خطوط جوجل العربية -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- أيقونات FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: 'Cairo', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 tracking-wide">
+
+    <!-- شريط التنقل (Navbar) -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-indigo-600 flex items-center gap-2">
+                <i class="fa-solid fa-chart-pie"></i> إحصاء بعيوننا
+            </a>
+            <div class="hidden md:flex space-x-reverse space-x-6 font-semibold">
+                <a href="#about" class="hover:text-indigo-600 transition">عن المنصة</a>
+                <a href="#journey" class="hover:text-indigo-600 transition">رحلة البيانات</a>
+                <a href="#sectors" class="hover:text-indigo-600 transition">مجالات الإحصاء</a>
+                <a href="#interactive" class="hover:text-indigo-600 transition">أدوات تفاعلية</a>
+                <a href="#critical" class="hover:text-indigo-600 transition">الوعي النقدي</a>
+            </div>
+            <a href="#interactive" class="bg-indigo-600 text-white px-5 py-2 rounded-full font-medium hover:bg-indigo-700 transition shadow">ابدأ رحلتك</a>
+        </div>
+    </nav>
+
+    <!-- القسم الرئيسي (Hero Section) -->
+    <header class="bg-gradient-to-r from-indigo-600 to-blue-600 text-white py-24 px-6 text-center shadow-inner relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:16px_16px]"></div>
+        <div class="max-w-4xl mx-auto relative z-10">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">الإحصاء ليس مجرد أرقام.. بل علم يرى الحياة!</h1>
+            <p class="text-lg md:text-xl mb-8 opacity-90 font-light">نحن هنا لنبسط لك علم البيانات ونمنحك الأدوات لتحويل الأرقام الصامتة إلى قرارات ذكية ومعرفة تنير المستقبل.</p>
+            <div class="flex justify-center gap-4 flex-wrap">
+                <a href="#about" class="bg-white text-indigo-700 px-8 py-3 rounded-lg font-bold shadow-lg hover:bg-gray-100 transition">اكتشف المفاهيم</a>
+                <a href="#journey" class="bg-indigo-800 text-white border border-indigo-500 px-8 py-3 rounded-lg font-bold shadow-lg hover:bg-indigo-900 transition">تتبع رحلة البيانات</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- قسم عن المنصة والمفاهيم الأساسية -->
+    <section id="about" class="max-w-7xl mx-auto px-6 py-20">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold text-gray-900 mb-4">ما هو علم الإحصاء؟</h2>
+            <p class="text-gray-600 max-w-2xl mx-auto">تعريف شامل بنشأة هذا العلم وأهم ركائزه التي تساعدنا على فهم العالم من حولنا.</p>
+        </div>
+        
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                <div class="w-12 h-12 bg-indigo-100 rounded-xl flex items-center justify-center text-indigo-600 text-xl mb-6"><i class="fa-solid fa-users"></i></div>
+                <h3 class="text-xl font-bold mb-3">المجتمع والعينة</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">المجتمع هو الهدف الكامل للدراسة، بينما العينة هي جزء صغير ممثل نختاره بذكاء لنفهم الكل دون عناء.</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                <div class="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center text-blue-600 text-xl mb-6"><i class="fa-solid fa-folder-open"></i></div>
+                <h3 class="text-xl font-bold mb-3">أنواع البيانات والمغيرات</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">تنقسم البيانات إلى وصفية (كالكلمات والألوان) وكمية (كالأرقام والأوزان)، وفهمها هو أول خطوة للتحليل.</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                <div class="w-12 h-12 bg-emerald-100 rounded-xl flex items-center justify-center text-emerald-600 text-xl mb-6"><i class="fa-solid fa-calculator"></i></div>
+                <h3 class="text-xl font-bold mb-3">مقاييس النزعة والتشتت</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">المتوسط الحسابي، الوسيط، والمنوال تقودنا لمركز البيانات، بينما يخبرها الانحراف المعياري بمدى تشتتها.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم رحلة البيانات (تفاعلي مبسط بالخطوات) -->
+    <section id="journey" class="bg-gray-100 py-20 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">📍 رحلة البيانات التفاعلية</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">كيف تتحول الأرقام الخام البسيطة إلى قرارات مصيرية وبناءة؟ تتبع المراحل السبعة:</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6 relative">
+                <!-- خطوة 1 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border-r-4 border-indigo-600">
+                    <span class="text-indigo-600 font-bold text-lg">01</span>
+                    <h4 class="font-bold text-md mt-2 mb-1">تحديد المشكلة</h4>
+                    <p class="text-xs text-gray-500">صياغة السؤال الصحيح الذي نبحث عن إجابته.</p>
+                </div>
+                <!-- خطوة 2 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border-r-4 border-blue-600">
+                    <span class="text-blue-600 font-bold text-lg">02</span>
+                    <h4 class="font-bold text-md mt-2 mb-1">جمع البيانات</h4>
+                    <p class="text-xs text-gray-500">استخدام الاستبيانات، المستشعرات أو السجلات.</p>
+                </div>
+                <!-- خطوة 3 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border-r-4 border-amber-500">
+                    <span class="text-amber-500 font-bold text-lg">03</span>
+                    <h4 class="font-bold text-md mt-2 mb-1">تنظيف المعطيات</h4>
+                    <p class="text-xs text-gray-500">حذف البيانات المكررة والخاطئة وتعديلها.</p>
+                </div>
+                <!-- خطوة 4 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border-r-4 border-purple-600">
+                    <span class="text-purple-600 font-bold text-lg">04</span>
+                    <h4 class="font-bold text-md mt-2 mb-1">التنظيم والتصنيف</h4>
+                    <p class="text-xs text-gray-500">ترتيب البيانات في جداول وقواعد بيانات منظمة.</p>
+                </div>
+                <!-- خطوة 5 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border-r-4 border-pink-600">
+                    <span class="text-pink-600 font-bold text-lg">05</span>
+                    <h4 class="font-bold text-md mt-2 mb-1">التحليل الإحصائي</h4>
+                    <p class="text-xs text-gray-500">تطبيق المعادلات والأساليب لاستخراج الأنماط.</p>
+                </div>
+                <!-- خطوة 6 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border-r-4 border-emerald-600">
+                    <span class="text-emerald-600 font-bold text-lg">06</span>
+                    <h4 class="font-bold text-md mt-2 mb-1">عرض النتائج</h4>
+                    <p class="text-xs text-gray-500">تحويل البيانات إلى رسوم بيانية ولوحات تفاعلية.</p>
+                </div>
+                <!-- خطوة 7 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border-r-4 border-red-600 md:col-span-2">
+                    <span class="text-red-600 font-bold text-lg">07</span>
+                    <h4 class="font-bold text-md mt-2 mb-1">تفسير ودعم القرار 🚀</h4>
+                    <p class="text-xs text-gray-500">اتخاذ إجراءات حقيقية بناءً على المعرفة والأدلة التي تم الوصول إليها بنجاح.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم مجالات تطبيق الإحصاء -->
+    <section id="sectors" class="max-w-7xl mx-auto px-6 py-20">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold text-gray-900 mb-4">محركات الحياة: أين نرى الإحصاء؟</h2>
+            <p class="text-gray-600 max-w-2xl mx-auto">يدخل علم الإحصاء في تفاصيل أدق القطاعات ليصنع مستقبلاً أفضل.</p>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+            <div class="p-6 bg-white border border-gray-100 rounded-xl text-center shadow-sm">
+                <i class="fa-solid fa-heart-pulse text-3xl text-red-500 mb-3"></i>
+                <h5 class="font-bold">الصحة</h5>
+                <p class="text-xs text-gray-500 mt-1">تتبع الأوبئة وتطوير الأدوية</p>
+            </div>
+            <div class="p-6 bg-white border border-gray-100 rounded-xl text-center shadow-sm">
+                <i class="fa-solid fa-graduation-cap text-3xl text-blue-500 mb-3"></i>
+                <h5 class="font-bold">التعليم</h5>
+                <p class="text-xs text-gray-500 mt-1">قياس وتطوير أداء الطلاب</p>
+            </div>
+            <div class="p-6 bg-white border border-gray-100 rounded-xl text-center shadow-sm">
+                <i class="fa-solid fa-chart-line text-3xl text-emerald-500 mb-3"></i>
+                <h5 class="font-bold">الاقتصاد والأعمال</h5>
+                <p class="text-xs text-gray-500 mt-1">تحليل السوق والتنبؤ بالأسعار</p>
+            </div>
+            <div class="p-6 bg-white border border-gray-100 rounded-xl text-center shadow-sm">
+                <i class="fa-solid fa-brain text-3xl text-purple-500 mb-3"></i>
+                <h5 class="font-bold">الذكاء الاصطناعي</h5>
+                <p class="text-xs text-gray-500 mt-1">تدريب الآلات على فهم الأنماط</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم أدوات وأنشطة تفاعلية (اختبار سريع بـ JavaScript) -->
+    <section id="interactive" class="bg-indigo-900 text-white py-20 px-6">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-12">
+                <span class="bg-indigo-800 text-indigo-300 px-4 py-1 rounded-full text-xs font-semibold uppercase tracking-wider">تحدّ ذكاءك</span>
+                <h2 class="text-3xl font-bold mt-3">هل أنت مستعد لاختبار معلوماتك؟</h2>
+                <p class="text-indigo-200 text-sm mt-2">سؤال سريع يقيس فهمك المبدئي لمفهوم العينة والمجتمع</p>
+            </div>
+
+            <!-- بطاقة الاختبار التفاعلي -->
+            <div class="bg-white text-gray-800 p-8 rounded-2xl shadow-xl">
+                <h4 class="text-lg font-bold mb-4" id="question">إذا أردنا معرفة متوسط أطوال جميع طلاب جامعة ما، وقيدنا الدراسة بـ 100 طالب فقط. ماذا نسمي الـ 100 طالب؟</h4>
+                <div class="space-y-3">
+                    <button onclick="checkAnswer(false)" class="w-full text-right p-4 border border-gray-200 rounded-xl hover:bg-indigo-5 text-sm font-medium transition flex justify-between items-center">
+                        <span>أ) المجتمع الإحصائي الكامل</span>
+                        <i class="fa-regular fa-circle text-gray-400"></i>
+                    </button>
+                    <button onclick="checkAnswer(true)" class="w-full text-right p-4 border border-gray-200 rounded-xl hover:bg-indigo-5 text-sm font-medium transition flex justify-between items-center">
+                        <span>ب) العينة الإحصائية الممثلة</span>
+                        <i class="fa-regular fa-circle text-gray-400"></i>
+                    </button>
+                </div>
+                <!-- مكان ظهور النتيجة -->
+                <div id="result" class="mt-6 text-center font-bold hidden"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الإحصاء في حياتنا والتفكير النقدي -->
+    <section id="critical" class="max-w-7xl mx-auto px-6 py-20">
+        <div class="bg-amber-50 border border-amber-200 rounded-3xl p-8 md:p-12 flex flex-col md:flex-row gap-8 items-center">
+            <div class="md:w-1/3 text-center">
+                <i class="fa-solid fa-magnifying-glass-chart text-7xl text-amber-500"></i>
+            </div>
+            <div class="md:w-2/3">
+                <h3 class="text-2xl font-bold text-gray-900 mb-4">عين ناقدة: احذر الإحصاءات المضللة!</h3>
+                <p class="text-gray-700 leading-relaxed mb-4 text-sm">
+                    ليست كل الأرقام التي تراها في وسائل التواصل الاجتماعي أو الأخبار دقيقة. يعلمك قسم <strong>"الإحصاء في حياتنا"</strong> كيف تتساءل دائماً: 
+                    من الذي جمع البيانات؟ ما هو حجم العينة؟ وهل تم صياغة الرسومات البيانية بشكل يخفي الحقيقة أم يظهرها؟
+                </p>
+                <div class="flex gap-4">
+                    <span class="bg-white border border-amber-300 px-3 py-1 rounded-md text-xs font-semibold text-amber-800">💡 تفكير نقدي</span>
+                    <span class="bg-white border border-amber-300 px-3 py-1 rounded-md text-xs font-semibold text-amber-800">📊 وعي بالبيانات</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- التذييل والمصادر التعليمية -->
+    <footer class="bg-gray-900 text-gray-400 py-12 px-6 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div>
+                <h5 class="text-white font-bold text-lg mb-2">منصة إحصاء بعيوننا</h5>
+                <p class="text-xs max-w-sm">نحو بناء مجتمع أكثر وعياً بالبيانات ودعماً لجودة الحياة وتحقيق التنمية المستدامة.</p>
+            </div>
+            <div class="flex gap-4 text-sm">
+                <a href="#" class="hover:text-white transition">مصادر إضافية</a>
+                <a href="#" class="hover:text-white transition">كتب مقترحة</a>
+                <a href="#" class="hover:text-white transition">اتصل بنا</a>
+            </div>
+        </div>
+        <div class="text-center text-xs mt-8 pt-6 border-t border-gray-800 opacity-60">
+            &copy; 2026 إحصاء بعيوننا. جميع الحقوق محفوظة.
+        </div>
+    </footer>
+
+    <!-- نظام التفاعل بالـ JavaScript للاختبار السريع -->
+    <script>
+        function checkAnswer(isCorrect) {
+            const resultDiv = document.getElementById('result');
+            resultDiv.classList.remove('hidden', 'text-green-600', 'text-red-600');
+            
+            if (isCorrect) {
+                resultDiv.innerText = "🎉 إجابة رائعة وصحيحة! الـ 100 طالب يمثلون العينة، بينما جميع طلاب الجامعة هم المجتمع.";
+                resultDiv.classList.add('text-green-600');
+            } else {
+                resultDiv.innerText = "❌ إجابة غير دقيقة. حاول مجدداً! المجتمع يمثل الكل، بينما الـ 100 طالب هم مجرد جزء (عينة).";
+                resultDiv.classList.add('text-red-600');
+            }
+        }
+    </script>
+</body>
+</html>
